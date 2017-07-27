@@ -11,4 +11,4 @@ Chrome でしか動作しません。
 - スイカ
 - みかん
 
-[グーグルのサイト](google.com)
+[グーグルのサイト](https://google.com)
